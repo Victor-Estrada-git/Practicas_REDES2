@@ -1,0 +1,8 @@
+MATCH p=()-[r]->() RETURN p LIMIT 50
+
+MATCH (d:departamento)<-[r]-(a:empleado)<-[s]-(p:proyecto) 
+RETURN d.nombre AS DEPARTAMENTO, a.NOMBRE + ' ' + a.APELLIDO AS EMPLEADO, p.nombre AS PROYECTO 
+ORDER BY DEPARTAMENTO;
+
+MATCH (n) RETURN labels(n) AS TIPO, count(*) AS CANTIDAD;
+

@@ -1,0 +1,688 @@
+ene 07, 2026 5:42:13 P.M. WebDownloader descargar
+INFO: Iniciando descarga de: http://info.cern.ch/
+ene 07, 2026 5:42:13 P.M. WebDownloader descargar
+SEVERE: Error durante la descarga: Illegal char <:> at index 4: http://info.cern.ch/
+ene 07, 2026 5:43:32 P.M. WebDownloader descargar
+INFO: Iniciando descarga de: http://motherfuckingwebsite.com/
+ene 07, 2026 5:43:32 P.M. WebDownloader crearDirectorio
+INFO: Directorio creado: minimal
+ene 07, 2026 5:43:33 P.M. WebDownloader descargarPaginaPrincipal
+INFO: Página principal guardada: minimal\index.html
+ene 07, 2026 5:43:33 P.M. WebDownloader descargar
+INFO: Descarga completada exitosamente
+ene 07, 2026 5:45:28 P.M. WebDownloader descargar
+INFO: Iniciando descarga de: http://info.cern.ch/
+ene 07, 2026 5:45:28 P.M. WebDownloader crearDirectorio
+INFO: Directorio creado: primera web
+ene 07, 2026 5:45:29 P.M. WebDownloader descargarPaginaPrincipal
+INFO: Página principal guardada: primera web\index.html
+ene 07, 2026 5:45:29 P.M. WebDownloader crearDirectorio
+INFO: Directorio creado: primera web\hypertext\WWW
+ene 07, 2026 5:45:29 P.M. WebDownloader descargarPaginaHTML
+INFO: Descargado: http://info.cern.ch/hypertext/WWW/TheProject.html
+ene 07, 2026 5:45:29 P.M. WebDownloader descargar
+INFO: Descarga completada exitosamente
+ene 07, 2026 5:50:57 P.M. WebDownloader descargar
+INFO: Iniciando descarga recursiva de: http://info.cern.ch/
+ene 07, 2026 5:50:58 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=0]: http://info.cern.ch/
+ene 07, 2026 5:50:59 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=1]: http://info.cern.ch/hypertext/WWW/TheProject.html
+ene 07, 2026 5:50:59 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/WhatIs.html
+ene 07, 2026 5:50:59 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Tools/Overview.html
+ene 07, 2026 5:50:59 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Policy.html
+ene 07, 2026 5:50:59 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/History.html
+ene 07, 2026 5:50:59 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Daemon/Overview.html
+ene 07, 2026 5:50:59 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Help.html
+ene 07, 2026 5:50:59 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/FAQ/List.html
+ene 07, 2026 5:50:59 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/NeXT/WorldWideWeb.html
+ene 07, 2026 5:50:59 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/News/9211.html
+ene 07, 2026 5:50:59 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Summary.html
+ene 07, 2026 5:51:00 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Status.html
+ene 07, 2026 5:51:00 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Technical.html
+ene 07, 2026 5:51:00 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Status.html#57
+ene 07, 2026 5:51:00 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Status.html#35
+ene 07, 2026 5:51:00 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Bibliography.html
+ene 07, 2026 5:51:00 P.M. WebDownloader$DownloadTask run
+WARNING: HTTP 404: http://info.cern.ch/hypertext/WWW/Administration/Mailing/Overview.html
+ene 07, 2026 5:51:00 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Helping.html
+ene 07, 2026 5:51:00 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/LineMode/Browser.html
+ene 07, 2026 5:51:00 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/LineMode/Defaults/Distribution.html
+ene 07, 2026 5:51:00 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/People.html
+ene 07, 2026 5:51:00 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/MailRobot/Overview.html
+ene 07, 2026 5:51:01 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/Copyright.html
+ene 07, 2026 5:51:01 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/LineMode/Defaults/Features.html
+ene 07, 2026 5:51:01 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/MailRobot/Status.html
+ene 07, 2026 5:51:01 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Daemon/Geography/Overview.html
+ene 07, 2026 5:51:01 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Terms.html
+ene 07, 2026 5:51:01 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Erwise/Status.html
+ene 07, 2026 5:51:01 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/LineMode/Internals.html
+ene 07, 2026 5:51:01 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/FAQ/NoInternet.html
+ene 07, 2026 5:51:01 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/MailRobot/Installation.html
+ene 07, 2026 5:51:01 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/NeXT/Installation.html
+ene 07, 2026 5:51:01 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Daemon/System33/Gateway.html
+ene 07, 2026 5:51:01 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/RelatedProducts.html
+ene 07, 2026 5:51:01 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/MidasWWW/Status.html
+ene 07, 2026 5:51:01 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/NeXT/MakingDocuments.html
+ene 07, 2026 5:51:01 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Daemon/User/Guide.html
+ene 07, 2026 5:51:01 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/DesignIssues/DosDonts.html
+ene 07, 2026 5:51:01 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Daemon/Basic.html
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/People.html#Pellow
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Notation.html
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/TheW3Book.html
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Daemon/JanetAndJohn.html
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Provider/Etiquette.html
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Daemon/WAISGate.html
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/VMSHelp/Overview.html
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Status.html#60
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/TBL_Disclaimer.html
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/News/9209.html
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Status.html#17
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/FIND/Status.html
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Protocols/RelevantProtocols.html
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/LineMode/DocIdeas.html
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/MailRobot/Features.html
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/LineMode/More.html
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Tools/HTMLGeneration/Overview.html
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Newsgroups.html
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Xanadu.html#Nelson
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Project/Coding.html
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/NeXT/Menus.html
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/LineMode/Defaults/Bugs.html
+ene 07, 2026 5:51:02 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/NeXT/Implementation/SourceFiles.html
+ene 07, 2026 5:51:03 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Daemon/DCLServer.html
+ene 07, 2026 5:51:03 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/MailRobot/Bugs.html
+ene 07, 2026 5:51:03 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/People.html#Cailliau
+ene 07, 2026 5:51:03 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/People.html#BernersLee
+ene 07, 2026 5:51:03 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Provider/Overview.html
+ene 07, 2026 5:51:03 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/FAQ/Bootstrap.html
+ene 07, 2026 5:51:03 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/LineMode/Defaults/Installation.html
+ene 07, 2026 5:51:03 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Bugs.html
+ene 07, 2026 5:51:03 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Daemon/Oracle/Overview.html
+ene 07, 2026 5:51:03 P.M. WebDownloader$DownloadTask run
+WARNING: HTTP 404: http://info.cern.ch/hypertext/WWW/WorkplanECP-PT.html
+ene 07, 2026 5:51:03 P.M. WebDownloader$DownloadTask run
+WARNING: HTTP 404: http://info.cern.ch/hypertext/WWW/Tools/TeX/Makefile
+ene 07, 2026 5:51:03 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/WorkingNotes/Overview.html
+ene 07, 2026 5:51:03 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Talks/ComputerSeminar.html
+ene 07, 2026 5:51:03 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/People.html#Pollermann
+ene 07, 2026 5:51:03 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/NeXT/Status.html
+ene 07, 2026 5:51:03 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/MailRobot/Help.html
+ene 07, 2026 5:51:03 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Daemon/VMSGateStatus.html
+ene 07, 2026 5:51:03 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Proposal.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/FAQ/WAISandGopher.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/JANETAccess.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/FineWWW/Status.html
+ene 07, 2026 5:51:04 P.M. WebDownloader$DownloadTask run
+WARNING: HTTP 404: http://info.cern.ch/hypertext/WWW/News/9101.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/DesignIssues/Overview.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Daemon/Status.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/NeXT/Implementation/Bugs.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/LineMode/Status.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Curses/Status.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/People/Pellow.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/FAQ/Server.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Talks/C5_17_May_91.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/LineMode/Defaults/QuickGuide.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Macintosh/Status.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/VMClient/Status.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/IntroCVS.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Protocols/HTTP/AsImplemented.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Library/Status.html
+ene 07, 2026 5:51:04 P.M. WebDownloader$DownloadTask run
+WARNING: HTTP 404: http://info.cern.ch/hypertext/WWW/Administration/AS_WorkPlan_91.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/FAQ/KeepingTrack.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/People.html#11
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/People/Groff.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/MarkUp/MarkUp.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/TkWWW/Status.html
+ene 07, 2026 5:51:04 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Addressing/Addressing.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/People.html#Groff
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Terms.html#link
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Talks/Title.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Descargado [depth=3]: http://info.cern.ch/hypertext/WWW/Viola/Status.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/MarkUp/Future.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/LineMode/Defaults/InstallNotSU.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Provider/ServerWriter.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/MarkUp/Entities.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Library/Bugs.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Talks/Introduction.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Talks/NeXT_Browser.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/LineMode/Defaults/Installation_VMS.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Daemon/Overview.html#13
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Project/Body.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Daemon/System33/gateway
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/FIND/Overview.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Library/Features.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/MarkUp/Connolly/MarkUp.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/LineMode/Defaults/Customisation.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Talks/FINDGateway.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/DesignIssues/BuildingBackLinks.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Project/ModuleHeader.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Daemon/User/Installation.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/MidasWWW/Announce1.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Provider/RadioButtons.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/FIND/Bugs.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/LineMode/Implementation/CommonMakefile
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/MarkUp/SGML.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Addressing/WAISAddressing.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/FAQ/telnet://info.cern.ch/
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Addressing/BNF.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Addressing/FileAddressing.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Addressing/HTTPAddressing.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Daemon/User/RuleFile.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Talks/C5_conclusion.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Project/Identifiers.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/DesignIssues/Navigation.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Talks/Seminar_LM.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Addressing/NewsAddressing.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/TkWWW/README
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Provider/ShellScript.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/TkWWW/BUGS
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/DesignIssues/Multiuser.html#1
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Daemon/Bugs.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/news:*
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Project/Language.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Talks/FIND_1.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/LineMode/Defaults/Porting.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Talks/ToCome.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/FAQ/telnet://info.funet.fi/
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/DesignIssues/Multiuser.html#2
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Addressing/TelnetAddressing.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Provider/ExistingData.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/NeXT/UsingNFS.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/FAQ/telnet://vms.huji.ac.il/
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/LineMode/Defaults/MachineTypes.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/FineWWW/Announcement_00.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/LineMode/vm-cms/Overview.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Project/Modules.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/MarkUp/SGML.html#5
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/TkWWW/COPYING
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/News/9204.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/MarkUp/Text.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/DesignIssues/Navigation.html#9
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Project/Headings.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/DesignIssues/Topology.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/MarkUp/Tags.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Addressing/Search.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Provider/AnonymousFTP.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Addressing/Escaping.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/TkWWW/HISTORY
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Talks/Overview.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Project/Directories.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/MarkUp/FindingExamples.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Project/IncludeFiles.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/LineMode/Defaults/NewsServer.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/MarkUp/HTMLConstraints.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Daemon/Features.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Talks/Available.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/DesignIssues/WhatIsAnIndex.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/DesignIssues/Versioning.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Talks/LineMode.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Project/CodingMarks.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Curses/Release_00.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Talks/C5_Questions.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Daemon/System33/mail
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/MailRobot/Implementation/CommonMakefile
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Protocols/HTTP.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/NeXT/Menus.html#10
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/DesignIssues/ProtocolVersions.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Addressing/GopherAddressing.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/timbl/Public/USTrip1992/Overview.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Talks/Technical.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Talks/C5_Committee.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/NeXT/Implementation/Features.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/NeXT/Menus.html#16
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Project/Macros.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Talks/Summary.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Daemon/User/Compilation.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Daemon/User/CommandLine.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/NeXT/Styles.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Daemon/User/Debugging.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Project/UseOfCVS.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/NeXT/Menus.html#21
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Terms.html#Hypertext
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/NeXT/Menus.html#22
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/external
+ene 07, 2026 5:51:05 P.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Addressing/Relative.html
+ene 07, 2026 5:51:05 P.M. WebDownloader descargar
+INFO: Descarga completada exitosamente
+ene 09, 2026 8:17:33 A.M. WebDownloader descargar
+INFO: Iniciando descarga recursiva de: http://info.cern.ch/
+ene 09, 2026 8:17:35 A.M. WebDownloader descargarPagina
+INFO: Descargado [depth=0]: http://info.cern.ch/
+ene 09, 2026 8:17:35 A.M. WebDownloader descargarPagina
+INFO: Descargado [depth=1]: http://info.cern.ch/hypertext/WWW/TheProject.html
+ene 09, 2026 8:17:36 A.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Policy.html
+ene 09, 2026 8:17:36 A.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Tools/Overview.html
+ene 09, 2026 8:17:36 A.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/WhatIs.html
+ene 09, 2026 8:17:36 A.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/History.html
+ene 09, 2026 8:17:36 A.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Daemon/Overview.html
+ene 09, 2026 8:17:37 A.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/NeXT/WorldWideWeb.html
+ene 09, 2026 8:17:37 A.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Summary.html
+ene 09, 2026 8:17:37 A.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Help.html
+ene 09, 2026 8:17:37 A.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/FAQ/List.html
+ene 09, 2026 8:17:37 A.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/News/9211.html
+ene 09, 2026 8:17:37 A.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Status.html#57
+ene 09, 2026 8:17:37 A.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Status.html#35
+ene 09, 2026 8:17:37 A.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Technical.html
+ene 09, 2026 8:17:37 A.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Bibliography.html
+ene 09, 2026 8:17:37 A.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Status.html
+ene 09, 2026 8:17:38 A.M. WebDownloader esUrlAccesible
+WARNING: HTTP 404: http://info.cern.ch/hypertext/WWW/Administration/Mailing/Overview.html
+ene 09, 2026 8:17:38 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/LineMode/Browser.html
+ene 09, 2026 8:17:38 A.M. WebDownloader$DownloadTask run
+WARNING: URL no accesible: http://info.cern.ch/hypertext/WWW/Administration/Mailing/Overview.html
+ene 09, 2026 8:17:38 A.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/Helping.html
+ene 09, 2026 8:17:38 A.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/People.html
+ene 09, 2026 8:17:38 A.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/LineMode/Defaults/Distribution.html
+ene 09, 2026 8:17:39 A.M. WebDownloader descargarPagina
+INFO: Descargado [depth=2]: http://info.cern.ch/hypertext/WWW/MailRobot/Overview.html
+ene 09, 2026 8:17:39 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/MailRobot/Status.html
+ene 09, 2026 8:17:39 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Daemon/Geography/Overview.html
+ene 09, 2026 8:17:39 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/Copyright.html
+ene 09, 2026 8:17:39 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Terms.html
+ene 09, 2026 8:17:39 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Erwise/Status.html
+ene 09, 2026 8:17:39 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/NeXT/Installation.html
+ene 09, 2026 8:17:39 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/FAQ/NoInternet.html
+ene 09, 2026 8:17:39 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/MailRobot/Installation.html
+ene 09, 2026 8:17:39 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Daemon/System33/Gateway.html
+ene 09, 2026 8:17:39 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/RelatedProducts.html
+ene 09, 2026 8:17:40 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/NeXT/MakingDocuments.html
+ene 09, 2026 8:17:40 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Daemon/User/Guide.html
+ene 09, 2026 8:17:40 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Daemon/Basic.html
+ene 09, 2026 8:17:40 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/MidasWWW/Status.html
+ene 09, 2026 8:17:40 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/DesignIssues/DosDonts.html
+ene 09, 2026 8:17:40 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Provider/Etiquette.html
+ene 09, 2026 8:17:40 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/People.html#Pellow
+ene 09, 2026 8:17:40 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Notation.html
+ene 09, 2026 8:17:40 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Daemon/JanetAndJohn.html
+ene 09, 2026 8:17:40 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/TheW3Book.html
+ene 09, 2026 8:17:40 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/TBL_Disclaimer.html
+ene 09, 2026 8:17:40 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/News/9209.html
+ene 09, 2026 8:17:40 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/FIND/Status.html
+ene 09, 2026 8:17:40 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Daemon/WAISGate.html
+ene 09, 2026 8:17:40 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Protocols/RelevantProtocols.html
+ene 09, 2026 8:17:41 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Newsgroups.html
+ene 09, 2026 8:17:41 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Status.html#60
+ene 09, 2026 8:17:41 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/VMSHelp/Overview.html
+ene 09, 2026 8:17:41 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Tools/HTMLGeneration/Overview.html
+ene 09, 2026 8:17:41 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Status.html#17
+ene 09, 2026 8:17:41 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Project/Coding.html
+ene 09, 2026 8:17:41 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/MailRobot/Features.html
+ene 09, 2026 8:17:41 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Xanadu.html#Nelson
+ene 09, 2026 8:17:41 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/NeXT/Implementation/SourceFiles.html
+ene 09, 2026 8:17:41 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/People.html#BernersLee
+ene 09, 2026 8:17:41 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/NeXT/Menus.html
+ene 09, 2026 8:17:41 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Daemon/DCLServer.html
+ene 09, 2026 8:17:41 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/LineMode/Defaults/Installation.html
+ene 09, 2026 8:17:41 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/FAQ/Bootstrap.html
+ene 09, 2026 8:17:41 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Provider/Overview.html
+ene 09, 2026 8:17:42 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/People.html#Cailliau
+ene 09, 2026 8:17:42 A.M. WebDownloader esUrlAccesible
+WARNING: HTTP 404: http://info.cern.ch/hypertext/WWW/WorkplanECP-PT.html
+ene 09, 2026 8:17:42 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Bugs.html
+ene 09, 2026 8:17:42 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/MailRobot/Bugs.html
+ene 09, 2026 8:17:42 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/WorkingNotes/Overview.html
+ene 09, 2026 8:17:42 A.M. WebDownloader$DownloadTask run
+WARNING: URL no accesible: http://info.cern.ch/hypertext/WWW/WorkplanECP-PT.html
+ene 09, 2026 8:17:42 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Proposal.html
+ene 09, 2026 8:17:42 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/People.html#Pollermann
+ene 09, 2026 8:17:42 A.M. WebDownloader esUrlAccesible
+WARNING: HTTP 404: http://info.cern.ch/hypertext/WWW/Tools/TeX/Makefile
+ene 09, 2026 8:17:42 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Daemon/Oracle/Overview.html
+ene 09, 2026 8:17:42 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Talks/ComputerSeminar.html
+ene 09, 2026 8:17:42 A.M. WebDownloader$DownloadTask run
+WARNING: URL no accesible: http://info.cern.ch/hypertext/WWW/Tools/TeX/Makefile
+ene 09, 2026 8:17:42 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/FAQ/WAISandGopher.html
+ene 09, 2026 8:17:42 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/MailRobot/Help.html
+ene 09, 2026 8:17:42 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/NeXT/Status.html
+ene 09, 2026 8:17:42 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Daemon/VMSGateStatus.html
+ene 09, 2026 8:17:42 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/JANETAccess.html
+ene 09, 2026 8:17:43 A.M. WebDownloader esUrlAccesible
+WARNING: HTTP 404: http://info.cern.ch/hypertext/WWW/News/9101.html
+ene 09, 2026 8:17:43 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Curses/Status.html
+ene 09, 2026 8:17:43 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/FineWWW/Status.html
+ene 09, 2026 8:17:43 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Talks/C5_17_May_91.html
+ene 09, 2026 8:17:43 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Daemon/Status.html
+ene 09, 2026 8:17:43 A.M. WebDownloader$DownloadTask run
+WARNING: URL no accesible: http://info.cern.ch/hypertext/WWW/News/9101.html
+ene 09, 2026 8:17:43 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/VMClient/Status.html
+ene 09, 2026 8:17:43 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/LineMode/Status.html
+ene 09, 2026 8:17:43 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/NeXT/Implementation/Bugs.html
+ene 09, 2026 8:17:43 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/DesignIssues/Overview.html
+ene 09, 2026 8:17:43 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/FAQ/Server.html
+ene 09, 2026 8:17:43 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/People/Pellow.html
+ene 09, 2026 8:17:43 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/IntroCVS.html
+ene 09, 2026 8:17:43 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Library/Status.html
+ene 09, 2026 8:17:43 A.M. WebDownloader esUrlAccesible
+WARNING: HTTP 404: http://info.cern.ch/hypertext/WWW/Administration/AS_WorkPlan_91.html
+ene 09, 2026 8:17:43 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/LineMode/Defaults/QuickGuide.html
+ene 09, 2026 8:17:43 A.M. WebDownloader$DownloadTask run
+WARNING: URL no accesible: http://info.cern.ch/hypertext/WWW/Administration/AS_WorkPlan_91.html
+ene 09, 2026 8:17:44 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/FAQ/KeepingTrack.html
+ene 09, 2026 8:17:44 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Protocols/HTTP/AsImplemented.html
+ene 09, 2026 8:17:44 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/MarkUp/MarkUp.html
+ene 09, 2026 8:17:44 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Macintosh/Status.html
+ene 09, 2026 8:17:44 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/TkWWW/Status.html
+ene 09, 2026 8:17:44 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Addressing/Addressing.html
+ene 09, 2026 8:17:44 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Terms.html#link
+ene 09, 2026 8:17:44 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/People/Groff.html
+ene 09, 2026 8:17:44 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/People.html#11
+ene 09, 2026 8:17:44 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/People.html#Groff
+ene 09, 2026 8:17:44 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Talks/Title.html
+ene 09, 2026 8:17:44 A.M. WebDownloader descargarPagina
+INFO: Profundidad máxima alcanzada para: http://info.cern.ch/hypertext/WWW/Viola/Status.html
+ene 09, 2026 8:17:44 A.M. WebDownloader descargar
+INFO: Descarga completada exitosamente
+ene 09, 2026 8:18:52 A.M. WebDownloader descargar
+INFO: Iniciando descarga recursiva de: https://stackoverflow.com/users/edit/
+ene 09, 2026 8:18:53 A.M. WebDownloader esUrlAccesible
+WARNING: HTTP 404: https://stackoverflow.com/users/edit/
+ene 09, 2026 8:18:53 A.M. WebDownloader$DownloadTask run
+WARNING: URL no accesible: https://stackoverflow.com/users/edit/
+ene 09, 2026 8:18:53 A.M. WebDownloader descargar
+INFO: Descarga completada exitosamente
